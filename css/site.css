@@ -1,0 +1,51 @@
+:root{
+  /* Alinhado com as cores do painel (index.html) */
+  --bg: #0b2664; /* fundo principal */
+  --card: #065b5b; /* cor dos cartões/painéis */
+  --txt: #020000; /* texto principal */
+  --acc: #09066a72; /* accent (pode incluir alfa) */
+  --muted: #94a3b8; /* texto secundário */
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,Segoe UI,Arial,"Helvetica Neue",Arial;
+  background:linear-gradient(135deg,var(--bg),#111827);
+  color:var(--txt);
+  padding:20px;
+}
+header{margin-bottom:16px;text-align:center}
+header h2{color:var(--acc)}
+.card{
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:12px;
+  padding:16px;
+  max-width:720px;
+  margin:0 auto;
+  box-shadow:0 6px 20px rgba(0,0,0,.4);
+}
+a.link{color:var(--txt);text-decoration:none;display:inline-block;margin-bottom:12px}
+.btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;background:var(--acc);color:#0b1220;font-weight:600;margin:4px}
+footer{color:var(--muted);text-align:center;margin-top:20px;padding-top:10px;border-top:1px solid rgba(255,255,255,.04)}
+pre, code, kbd, samp{
+  background:rgba(255,255,255,0.03);
+  color:var(--txt);
+  padding:4px 8px;
+  border-radius:6px;
+}
+/* ensure links inside cards are visible */
+.card a{color:var(--acc)}
+/* layout helpers used by index.html */
+.container{max-width:1000px;margin:0 auto;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{ /* ensure card rule is definitive */
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:16px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)
+}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0 0 14px;color:var(--muted);min-height:40px}
+.link{display:inline-block;margin-bottom:12px;text-decoration:none;color:var(--txt)}
+.wrap{max-width:720px;margin:0 auto;padding:16px;border-radius:12px}
+

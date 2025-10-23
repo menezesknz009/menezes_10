@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Missão 07 – Lista de Tarefas</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header><h2>Projeto JavaScript – Menezes</h2></header>
+  <a class="link" href="index.html">← Voltar ao menu</a>
+  <div class="wrap">
+    <h3>Tarefas de Estudo</h3>
+    <input id="tarefa" placeholder="Ex.: Ler capítulo 1" />
+    <button onclick="add()">Adicionar</button>
+    <ul id="lista"></ul>
+  </div>
+  <footer><small>Desenvolvido por <strong>Menezes</strong></small></footer>
+  <script>
+    // Cria itens <li> dinamicamente e permite remover
+    const lista=document.getElementById('lista');
+    function add(){
+      const t=document.getElementById('tarefa');
+      if(!t.value.trim()) return;
+      const li=document.createElement('li');
+      li.textContent=t.value.trim()+" ";
+      const del=document.createElement('button');
+      del.textContent='Remover';
+      del.onclick=()=> li.remove();
+      li.appendChild(del);
+      lista.appendChild(li);
+      t.value='';
+    }
+  </script>
+</body>
+</html>
+
+
+
+

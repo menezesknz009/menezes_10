@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Missão 01 – Botões Básicos</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header>
+    <h2>Projeto JavaScript – Menezes</h2>
+  </header>
+
+  <a class="link" href="index.html">← Voltar ao menu</a>
+
+  <div class="card">
+    <h2 id="titulo">Bem-vindo(a)!</h2>
+    <p id="msg">Clique nos botões para interagir.</p>
+    <button class="btn" onclick="mudarTexto()">Mudar texto</button>
+    <button class="btn" onclick="mudarCor()">Mudar cor</button>
+  </div>
+
+  <footer>
+     <small>Desenvolvido por <strong>Menezes</strong> 💻</small> <br>
+    &copy; 2025 . Todos os Direitos Reservados
+  </footer>
+
+  <script>
+    function mudarTexto(){
+      document.getElementById('msg').textContent = 'Texto alterado com JS! ✅';
+    }
+    function mudarCor(){
+      document.getElementById('titulo').style.color = '#0a7';
+    }
+  </script>
+</body>
+</html>

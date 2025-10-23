@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Missão 04 – Pedra, Papel e Tesoura</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header><h2>Projeto JavaScript – Menezes</h2></header>
+  <a class="link" href="index.html">← Voltar ao menu</a>
+  <div class="wrap">
+    <h3>Pedra, Papel e Tesoura</h3>
+    <div>
+      <button onclick="jogar('pedra')">🪨 Pedra</button>
+      <button onclick="jogar('papel')">📄 Papel</button>
+      <button onclick="jogar('tesoura')">✂️ Tesoura</button>
+    </div>
+    <p id="out"></p>
+  </div>
+  <footer><small>Desenvolvido por <strong>Menezes</strong></small></footer>
+  <script>
+    const op=['pedra','papel','tesoura'];
+    function jogar(user){
+      const bot=op[Math.floor(Math.random()*3)];
+      let r='';
+      if(user===bot) r='Empate';
+      else if((user==='pedra'&&bot==='tesoura')||(user==='papel'&&bot==='pedra')||(user==='tesoura'&&bot==='papel')) r='Você venceu!';
+      else r='Você perdeu.';
+      document.getElementById('out').textContent=`Você: ${user} | Bot: ${bot} → ${r}`;
+    }
+  </script>
+</body>
+</html>
+
+
+
+

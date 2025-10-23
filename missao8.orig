@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Missão 08 – Semáforo</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header><h2>Projeto JavaScript – Menezes</h2></header>
+  <a class="link" href="index.html">← Voltar ao menu</a>
+  <div class="wrap">
+    <h3>Semáforo</h3>
+    <div class="semaforo">
+      <div id="r" class="luz r"></div>
+      <div id="y" class="luz y"></div>
+      <div id="g" class="luz g"></div>
+    </div>
+    <button onclick="iniciar()">Iniciar</button>
+  </div>
+  <footer><small>Desenvolvido por <strong>Menezes</strong></small></footer>
+  <script>
+    // Controla a ativação das luzes com setInterval
+    let i=0, timer; const ord=['r','y','g'];
+    function ligar(id){ ['r','y','g'].forEach(x=>document.getElementById(x).classList.remove('on')); document.getElementById(id).classList.add('on'); }
+    function iniciar(){ clearInterval(timer); ligar('r'); i=0; timer=setInterval(()=>{ i=(i+1)%3; ligar(ord[i]); }, 1000); }
+  </script>
+</body>
+</html>
+
+
+
+
+
+

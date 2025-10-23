@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Missão 03 – Adivinhação</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header><h2>Projeto JavaScript – Menezes</h2></header>
+  <a class="link" href="index.html">← Voltar ao menu</a>
+  <div class="card">
+    <h3>Adivinhe o número (1 a 10)</h3>
+    <input id="palpite" type="number" min="1" max="10"/>
+    <button id="btn">Tentar</button>
+    <p id="resp"></p>
+  </div>
+  <footer><small>Desenvolvido por <strong>Menezes</strong></small></footer>
+  <script>
+
+    let segredo = Math.floor(Math.random()*10)+1;
+    document.getElementById('btn').onclick = ()=>{
+      const n = Number(document.getElementById('palpite').value);
+      const resp = document.getElementById('resp');
+      if(!n) return resp.textContent='Digite um número válido.';
+      if(n===segredo){ resp.textContent='Acertou! 🎉 Novo número gerado.'; segredo=Math.floor(Math.random()*10)+1; }
+      else if(n>segredo){ resp.textContent='Menor...'; }
+      else { resp.textContent='Maior...'; }
+    }
+  </script>
+</body>
+</html>

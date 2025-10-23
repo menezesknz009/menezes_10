@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Missão 02 – Eventos</title>
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header><h2>Projeto JavaScript – Menezes</h2></header>
+  <a class="link" href="index.html">← Voltar ao menu</a>
+  <div class="box">
+    <p id="hover">Passe o mouse aqui 👀</p>
+    <input id="nome" placeholder="Digite seu nome" />
+    <p id="saida"></p>
+  </div>
+  <footer> <small>Desenvolvido por <strong>Menezes</strong> 💻</small> <br>
+    &copy; 2025 . Todos os Direitos Reservados</footer>
+  <script>
+    // addEventListener registra ouvintes para eventos
+    const hover = document.getElementById('hover');
+    const nome = document.getElementById('nome');
+    const saida = document.getElementById('saida');
+    hover.addEventListener('mouseover', ()=> hover.textContent='Uau! mouseover funcionou!');
+    nome.addEventListener('input', ()=> saida.textContent=`Olá, ${nome.value||'...'}`);
+  </script>
+</body>
+</html>
